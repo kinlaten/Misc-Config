@@ -1,0 +1,144 @@
+{
+	"name": "Vimium C",
+	"@time": "11/08/2025, 16:45:40",
+	"time": 1754894740754,
+	"environment": {
+		"extension": "2.12.2",
+		"platform": "linux",
+		"chromium": 138
+	},
+	"autoReduceMotion": 0,
+	"clipSub": [
+		"p=^git@([^/:]+):=https://$1/=",
+		"s@^https://(?:www\\.)?google\\.com(?:\\.[^/]+)?/url\\?(?:[^&#]+&)*?url=([^&#]+)@$1@,matched,decodecomp",
+		"r@^https://github\\.com/[^\\s\\/?#]+/[^\\s\\/?#]+(?=/)@@,matched",
+		"si@^https?://link\\.zhihu\\.com/\\?target=@@,decodecomp",
+		"g@^https://www\\.zhihu\\.com/question/\\d+(?=/answer/?$)@@,matched",
+		"p@^https://item\\.m\\.jd\\.com/product/(\\d+)\\.html\\b@https://item.jd.com/$1.html@",
+		""
+	],
+	"exclusionListenHash": false,
+	"exclusionRules": [
+		{
+			"passKeys": "A l l ",
+			"pattern": ":https://www.typing.com/"
+		},
+		{
+			"passKeys": "",
+			"pattern": ":https://www.typing.com/"
+		},
+		{
+			"passKeys": "f ",
+			"pattern": ":https://www.youtube.com/"
+		},
+		{
+			"passKeys": "o ",
+			"pattern": ":https://typersguild.com/"
+		},
+		{
+			"passKeys": "b ",
+			"pattern": ":https://typersguild.com/"
+		},
+		{
+			"passKeys": "",
+			"pattern": ":https://typersguild.com/"
+		},
+		{
+			"passKeys": "A l l ",
+			"pattern": ":https://www.musicca.com/"
+		},
+		{
+			"passKeys": "o ",
+			"pattern": ":https://monkeytype.com/"
+		},
+		{
+			"passKeys": "b ",
+			"pattern": ":https://monkeytype.com/"
+		}
+	],
+	"keyLayout": 2,
+	"keyMappings": [
+		"#!no-check",
+		"unmapAll",
+		"",
+		"map b Vomnibar.activateBookmarksInNewTab",
+		"",
+		"map eu Vomnibar.activateEditUrlInNewTab",
+		"",
+		"map o Vomnibar.activateInNewTab",
+		"",
+		"map H goBack",
+		"map L goForward",
+		"map J previousTab",
+		"map K nextTab",
+		"",
+		"map j scrollDown",
+		"map k scrollUp",
+		"map h scrollLeft",
+		"map l scrollRight",
+		"",
+		"map d scrollPageDown",
+		"map u scrollPageUp",
+		"",
+		"map td duplicateTab",
+		"map tp togglePinTab",
+		"",
+		"map f LinkHints.activate",
+		"map F LinkHints.activateOpenInNewForegroundTab",
+		"map yy copyCurrentUrl",
+		"map yt LinkHints.activateCopyLinkText",
+		"",
+		"",
+		"map / enterFindMode",
+		"map n performFind",
+		"map N performBackwardsFind",
+		"",
+		"map gi focusInput",
+		"map gg scrollToTop",
+		"map G scrollToBottom",
+		"",
+		"map r restoreTab",
+		"map x removeTab",
+		"",
+		"map w Vomnibar.activateTabs",
+		""
+	],
+	"linkHintCharacters": "dsavewrqcxz",
+	"nextPatterns":
+"下一封,下页,下一页,下一章,后一页,下一张,.btn-next,[data-slp-action=nextSlide]:not(div),next,more,newer,>,›,→,»,≫,>>",
+	"previousPatterns":
+"上一封,上页,上一页,上一章,前一页,上一张,.btn-prev,[data-slp-action=prevSlide]:not(div),prev,previous,back,older,<,‹,←,«,≪,<<",
+	"searchEngines": [
+		"w: https://www.wikipedia.org/w/index.php?title=Special:Search&search=%s Wikipedia",
+		"l: https://libgen.gs/index.php?req=%s Library Genesis",
+		"# More examples.",
+		"#",
+		"hac: https://hopamchuan.com/search?q=%s Hop Am Chuan",
+		"gt: https://translate.google.com/?hl=vi&sl=en&tl=vi&text=%s Google Translate",
+		"# (Vimium supports search completion Wikipedia, as",
+		"# above, and for these.)",
+		"#",
+		"g: https://www.google.com/search?q=%s Google",
+		"# l: https://www.google.com/search?q=%s&btnI I'm feeling lucky...",
+		"y: https://www.youtube.com/results?search_query=%s Youtube",
+		"gm: https://www.google.com/maps?q=%s Google maps",
+		"# b: https://www.bing.com/search?q=%s Bing",
+		"# d: https://duckduckgo.com/?q=%s DuckDuckGo",
+		"az: https://www.amazon.com.au/s/?field-keywords=%s",
+		"# qw: https://www.qwant.com/?q=%s Qwant",
+		"r: https://www.reddit.com/search/?q=%s Reddit",
+		"gh: https://github.com/search?q=%s&type=repositories Github",
+		"",
+		"d: https://en.wiktionary.org/wiki/%s Wikitionary",
+		"dc: https://www.discogs.com/search?q=%s Discogs",
+		"lr: https://www.lyrics.com/lyrics/%s Lyrics",
+		"m: https://www.mankier.com/?q=%s Manual",
+		"",
+		"gi: https://www.google.com/search?q=%s&tbm=isch Google Images",
+		"",
+		"yl: https://youglish.com/pronounce/%s/english YouEnglish",
+		""
+	],
+	"showActionIcon": false,
+	"vimSync": true
+}
